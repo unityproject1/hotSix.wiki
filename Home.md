@@ -1,0 +1,35 @@
+Welcome to the hotSix wiki!
+
+강의자료 링크
+
+[[221118] 내배캠 4기 발제 - 기초프로젝트](https://teamsparta.notion.site/221118-4-9c72642905da401aae1d0254dbaddeaa)
+
+[JS로 하는 SPA](https://teamsparta.notion.site/JS-SPA-b0047681251e4fab8f036cdfaa0b5e8c)
+
+[SPA-Practice-by-Vanilla-JS](https://github.com/rjc1704/SPA-Practice-by-Vanilla-JS)
+
+[[React 4기] FIREBASE](https://teamsparta.notion.site/React-4-FIREBASE-37263485a71c4a43929940cf0345a6ab)
+
+[Firebase-Lecture-by-Vanilla-JS](https://github.com/rjc1704/Firebase-Lecture-by-Vanilla-JS)
+
+- **회원 기능**
+    - [ ]  Authentication 에서 제공하는 api를 사용하여 회원 가입, 로그인 구현할 수 있다.
+    - [ ]  Authentication 과 Storage에서 제공하는 api를 사용하여 마이 페이지 프로필 수정 구현
+- **HTML, CSS**
+    - [ ]  미디어쿼리를 이용하여 반응형 웹 구현을 할 수 있다. (데스크탑 버전, 모바일 버전)
+        - 웹퍼블리싱 정복반 반응형 참고
+- **SPA**
+    - [ ]  SPA Routing 적용 : index.html 파일 내에 하나의 div element를 대상으로 router.js에서 동적으로 페이지 내용 전환
+    - [ ]  CSR (Client Side Rendering) 적용 : 서버로부터 json 데이터 받아와서 새로고침 없이 화면 전환
+- **CRUD**
+    - [ ]  게시글 쓰기 기능 구현
+    - [ ]  게시글 글 보여주기 구현
+    - [ ]  게시글 글 수정 구현
+    - [ ]  게시글 글 삭제 구현
+- **GIT**
+    - [ ]  git add / commit / push 활용
+    - [ ]  git 브랜치/ PR / merge 활용
+    - [ ]  github pull request에서 Code review 활용
+- 배포
+    - [ ]  S3 이용하여 배포하기
+    - [ ]  Route 53, 가비아를 이용하여 도메인 연결하기
