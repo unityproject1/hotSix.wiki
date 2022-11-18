@@ -1,5 +1,7 @@
 Welcome to the hotSix wiki!
 
+[피그마](https://www.figma.com/file/34oZtp1YWhI7nXeORJDJYs/%ED%95%AB%EC%8B%9D%EC%8A%A4?t=rEzT4nZwcKHNOBIa-6)
+
 강의자료 링크
 
 [[221118] 내배캠 4기 발제 - 기초프로젝트](https://teamsparta.notion.site/221118-4-9c72642905da401aae1d0254dbaddeaa)
