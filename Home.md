@@ -29,7 +29,7 @@ Welcome to the hotSix wiki!
     - [ ]  게시글 글 수정 구현
     - [ ]  게시글 글 삭제 구현
 - **GIT**
-    - [ ]  git add / commit / push 활용
+    - [x]  git add / commit / push 활용
     - [ ]  git 브랜치/ PR / merge 활용
     - [ ]  github pull request에서 Code review 활용
 - 배포
