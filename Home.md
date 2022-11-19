@@ -6,13 +6,39 @@ Welcome to the hotSix wiki!
 
 [[221118] 내배캠 4기 발제 - 기초프로젝트](https://teamsparta.notion.site/221118-4-9c72642905da401aae1d0254dbaddeaa)
 
-[JS로 하는 SPA](https://teamsparta.notion.site/JS-SPA-b0047681251e4fab8f036cdfaa0b5e8c)
+## JS로 하는 SPA
 
-[SPA-Practice-by-Vanilla-JS](https://github.com/rjc1704/SPA-Practice-by-Vanilla-JS)
+[JS로 하는 SPA 강의_류제천 튜터 - 줌 강의](https://us02web.zoom.us/rec/share/FIRsxwF4rOBPfeDLdrD87-_IM9bmpw8mQso_-tn_HYbBDZy-TEjfq9PJ1ZKVvg1q.3oTwXvN7_5J6tKvH)
 
-[[React 4기] FIREBASE](https://teamsparta.notion.site/React-4-FIREBASE-37263485a71c4a43929940cf0345a6ab)
+```txt
+h%v=1oah
+```
 
-[Firebase-Lecture-by-Vanilla-JS](https://github.com/rjc1704/Firebase-Lecture-by-Vanilla-JS)
+[JS로 하는 SPA - 노션: 강의자료](https://teamsparta.notion.site/JS-SPA-b0047681251e4fab8f036cdfaa0b5e8c)
+
+[SPA-Practice-by-Vanilla-JS - 깃헙: 강의자료](https://github.com/rjc1704/SPA-Practice-by-Vanilla-JS)
+
+## Firebase_류제천 튜터
+
+[Firebase_류제천 튜터 - 1부 - 줌강의](https://us02web.zoom.us/rec/share/mWL9LymjOZhm5gnfO-Gtf5Xj6epOx8VdakDtSytVGq0WbKMJv5dluoZ2XnFUNbeS.D1QCJSF5-lEhONG7?startTime=1668667522000)
+
+```txt
+V2Q?CNpu
+```
+
+[Firebase_류제천 튜터 - 2부 - 줌강의](https://us02web.zoom.us/rec/share/mWL9LymjOZhm5gnfO-Gtf5Xj6epOx8VdakDtSytVGq0WbKMJv5dluoZ2XnFUNbeS.D1QCJSF5-lEhONG7?startTime=1668679242000)
+
+```txt
+V2Q?CNpu
+```
+
+[[React 4기] FIREBASE - 노션: 강의자료](https://teamsparta.notion.site/React-4-FIREBASE-37263485a71c4a43929940cf0345a6ab)
+
+[Firebase-Lecture-by-Vanilla-JS - 깃헙: 강의자료](https://github.com/rjc1704/Firebase-Lecture-by-Vanilla-JS)
+
+<br>
+
+## 요구사항
 
 - **회원 기능**
     - [ ]  Authentication 에서 제공하는 api를 사용하여 회원 가입, 로그인 구현할 수 있다.
