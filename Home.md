@@ -6,7 +6,7 @@
 ## 개발 리소스
 
 ```txt
-hotsix@ruu.kr
+hotsix-admin@ruu.kr
 ```
 
 ```txt
