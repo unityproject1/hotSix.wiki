@@ -1,4 +1,19 @@
-Welcome to the hotSix wiki!
+# Welcome to the hotSix wiki!
+
+
+# 리소스
+
+## 개발 리소스
+
+```txt
+hotsix@ruu.kr
+```
+
+```txt
+123456879
+```
+
+## 디자인 리소스
 
 [피그마](https://www.figma.com/file/34oZtp1YWhI7nXeORJDJYs/%ED%95%AB%EC%8B%9D%EC%8A%A4?t=rEzT4nZwcKHNOBIa-6)
 
