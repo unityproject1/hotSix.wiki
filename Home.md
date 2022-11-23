@@ -5,8 +5,20 @@
 
 ## 개발 리소스
 
+로그인 시도용 ID입니다.
+
 ```txt
 hotsix-admin@ruu.kr
+```
+
+```txt
+123!@#asd
+```
+
+회원가입 시도용 ID입니다.
+
+```txt
+hotsix-Create@ruu.kr
 ```
 
 ```txt
